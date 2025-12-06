@@ -1,2 +1,1 @@
-# Sakthiforgetech
-React Native
+sakthiforgetech
